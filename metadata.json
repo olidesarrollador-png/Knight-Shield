@@ -1,0 +1,8 @@
+{
+  "name": "Knight Shield",
+  "description": "Plataforma de IA empresarial independiente. Knight Shield ofrece herramientas de Chat, Video, Hosting y Análisis Forense de Datos con seguridad de grado militar.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
